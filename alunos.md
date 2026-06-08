@@ -2,7 +2,7 @@
 
 
 
-Exemplo: 
+Exemplo:
 
 | Ana Souza | RA: 2025001 | feature/ana-souza |
 
@@ -11,4 +11,6 @@ Exemplo:
 
 
 Lista:
+
+| Eduardo Paliotta | RM:3245 | feature/Eduardo |
 
